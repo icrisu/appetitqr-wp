@@ -4,7 +4,7 @@ Tags: restaurant, qr code, restaurant menu, online ordering, whatsapp ordering
 Requires at least: 6.4
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -73,6 +73,24 @@ Customers can browse the menu, add products to their order and send the order to
 
 The WordPress plugin does not process payments or route orders through a third-party marketplace.
 
+= Digital signage and social videos =
+
+AppetitQR can turn the TVs in your restaurant into animated slides and menu boards built from your own dishes, photos and prices.
+
+Open tv.appetitqr.com on any smart TV and scan the code to pair it. Playlists and schedules decide what plays and when. Prices stay in sync with your menu, sold-out dishes leave the loop, and screens keep playing if the internet drops.
+
+The same slides can become videos for Instagram Reels, TikTok, YouTube Shorts and feed posts. Pick a format (9:16, 4:5, 1:1 or 16:9), add music and download an MP4. The video is made in your browser.
+
+= AI restaurant assistant in ChatGPT =
+
+Connect ChatGPT to AppetitQR and run your restaurant by chatting. Ask in plain words to add a dish with a photo, change prices in bulk, mark a dish as sold out, import or translate your menu, schedule a happy hour or create an Instagram or Facebook ad.
+
+You see a preview before any change is applied.
+
+= Scheduled menu promotions =
+
+Run happy hours and weekly specials. Set a percentage or amount off, choose the days and hours, and AppetitQR changes your menu prices at the start and puts them back at the end. The discounted prices also show in the menu embedded on your WordPress website once its cache refreshes.
+
 = More than a WordPress menu plugin =
 
 The WordPress plugin is an integration with the AppetitQR restaurant menu platform.
@@ -84,11 +102,16 @@ AppetitQR provides additional tools for creating and managing digital restaurant
 * Dine-in table menus
 * Commission-free online ordering
 * WhatsApp and phone ordering
+* AI restaurant assistant in ChatGPT
 * AI menu import from PDF and Word documents
 * AI menu translation
 * Multilingual menus
+* Allergen menus
+* Digital signage: TV menu boards, playlists and schedules
+* Restaurant video maker for Reels, TikTok and YouTube
+* Scheduled menu promotions and happy hours
 * Installable menus (PWA)
-* Push promotions
+* Push notifications
 * Multiple restaurant locations
 * Custom branding and menu templates
 * Custom domains
@@ -203,6 +226,14 @@ Yes. If ordering is enabled for the location, visitors can add products to a car
 
 AppetitQR's ordering system is designed for commission-free ordering. Orders sent through WhatsApp or phone do not pass through a third-party food marketplace.
 
+= Can I show my menu on TV screens? =
+
+Yes. AppetitQR's digital signage turns any smart TV into animated menu boards and dish slides that follow your menu prices. Signage is managed in your AppetitQR account, not in the WordPress plugin.
+
+= Can I manage my menu from ChatGPT? =
+
+Yes. Connect ChatGPT to your AppetitQR account to edit dishes, change prices, translate your menu and schedule promotions by chatting. Changes appear in the embedded WordPress menu when its cache refreshes.
+
 = Can I use the plugin without WordPress? =
 
 The plugin is specifically for WordPress websites. AppetitQR itself provides standalone digital restaurant menu pages that can be shared through QR codes or links.
@@ -266,6 +297,12 @@ AppetitQR privacy policy: https://appetitqr.com/privacy
 
 == Changelog ==
 
+= 1.0.3 =
+
+* Readme: documented AppetitQR's digital signage, restaurant video maker, AI restaurant assistant in ChatGPT, scheduled promotions and allergen menus.
+* Readme: new FAQ entries about TV screens and ChatGPT.
+* New plugin banners.
+
 = 1.0.2 =
 
 * Added support for the Lumiere menu template: typographic gold header, ornamented category titles and dark gold-bordered product cards.
@@ -284,6 +321,10 @@ AppetitQR privacy policy: https://appetitqr.com/privacy
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.3 =
+
+Readme and banner refresh; no functional changes.
 
 = 1.0.2 =
 
